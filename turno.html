@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedir Turno</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background: #f5f7fa;
+            font-family: Arial;
+        }
+
+        .card {
+            width: 380px;
+            background: white;
+            padding: 25px;
+            margin: 80px auto;
+            border-radius: 12px;
+            box-shadow: 0 0 10px #ccc;
+            text-align: center;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+            background: #2a63a4;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        #volver {
+            background: #888;
+            margin-top: 15px;
+        }
+
+        #resultado {
+            margin-top: 20px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Pedir Turno</h2>
+
+    <label>Nombre:</label>
+    <input type="text" id="nombre">
+
+    <label>Contraseña:</label>
+    <input type="password" id="contra">
+
+    <label>Elegí el día del turno:</label>
+    <select id="dia">
+        <option value="Lunes 10:00 hs">Lunes 10:00 hs</option>
+        <option value="Martes 14:00 hs">Martes 14:00 hs</option>
+        <option value="Miércoles 15:30 hs">Miércoles 15:30 hs</option>
+        <option value="Jueves 12:00 hs">Jueves 12:00 hs</option>
+        <option value="Viernes 09:00 hs">Viernes 09:00 hs</option>
+    </select>
+
+    <button onclick="confirmarTurno()">Confirmar Turno</button>
+
+    <p id="resultado"></p>
+
+   
+    <button id="volver" onclick="window.location.href='index.html'">
+        Volver al Inicio
+    </button>
+</div>
+
+<script>
+    function confirmarTurno() {
+        let nombre = document.getElementById("nombre").value;
+        let contra = document.getElementById("contra").value;
+        let dia = document.getElementById("dia").value;
+
+        if (nombre === "" || contra === "") {
+            document.getElementById("resultado").style.color = "red";
+            document.getElementById("resultado").innerHTML = 
+                "Completa todos los campos.";
+            return;
+        }
+
+        document.getElementById("resultado").style.color = "green";
+        document.getElementById("resultado").innerHTML =
+              nombre + ", tu turno fue confirmado para:<br><br><strong>" + dia + "</strong>";
+    }
+</script>
+
+</body>
+</html>

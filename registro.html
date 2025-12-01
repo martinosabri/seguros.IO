@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+    <h2>Registro</h2>
+
+    <form action="registro.php" method="POST">
+
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+
+        <input type="email" name="email" placeholder="Correo" required>
+
+        <input type="password" name="password" placeholder="Contraseña" required>
+
+        <label>Tipo de Seguro:</label>
+        <select name="seguro" required>
+            <option value="1">Seguro de Auto</option>
+            <option value="2">Seguro de Moto</option>
+            <option value="3">Seguro de Vida</option>
+            <option value="4">Seguro de Hogar</option>
+            <option value="5">Seguro de Salud</option>
+        </select>
+
+        <label>Empleado Asignado:</label>
+        <select name="empleado" required>
+            <option value="1">Juan Pérez</option>
+            <option value="2">María López</option>
+            <option value="3">Carlos Díaz</option>
+            <option value="4">Lucía Fernández</option>
+        </select>
+
+        <button type="submit">Registrarse</button>
+    </form>
+</div>
+</body>
+</html>

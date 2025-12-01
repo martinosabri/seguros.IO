@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aseguradora</title>
+     <link rel="stylesheet" href="stylos.css">
+    <link rel="icon" type="image/png" href="logo.png">
+
+</head>
+<body>
+    <header>
+        <h1>Aseguradora la familia</h1>
+        <nav id="navBar">
+            <div>
+                <a href="registro.html" id="linkRegistro">Registrarse</a>
+                <a href="login.html" id="linkLogin">Ingresar</a>
+                <a href="turno.html">Pedir Turno</a>
+                <span id="usuarioBienvenido" style="display:none;"></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Vos tranquilo, nosotros lo protegemos</h2>
+        <p>En Aseguradora Premium ofrecemos protección completa para tu familia, tu patrimonio y tu futuro. Nuestro compromiso es brindarte seguridad, confianza y respaldo en cada etapa de tu vida.</p>
+     
+    </section>
+
+    <h2 class="sectionTitle">Nuestros Seguros</h2>
+    <section class="cards">
+        <div class="cardSeguro">
+            <h3>Seguro de Auto</h3>
+            <p>Cobertura completa ante accidentes, robos, daños a terceros y asistencia vehicular las 24 horas.</p>
+        </div>
+        <div class="cardSeguro">
+            <h3>Seguro de Hogar</h3>
+            <p>Protección contra incendios, robos, daños por agua, responsabilidad civil y más.</p>
+        </div>
+        <div class="cardSeguro">
+            <h3>Seguro de Vida</h3>
+            <p>Garantiza el bienestar económico de tu familia con planes personalizados y flexibles.</p>
+        </div>
+        <div class="cardSeguro">
+            <h3>Seguro de Salud</h3>
+            <p>Acceso inmediato a clínicas, tratamientos especializados y atención médica privada.</p>
+        </div>
+    </section>
+
+    <section class="infoSection">
+        <h2>¿Por qué elegirnos?</h2>
+        <p>En Aseguradora Premium trabajamos para ofrecerte tranquilidad y respaldo siempre que lo necesites. Con más de 20 años de experiencia, contamos con miles de clientes satisfechos y un equipo de expertos dedicados a brindarte soluciones rápidas y efectivas.</p>
+        <ul>
+            <li>Atención personalizada 24/7</li>
+            <li>Planes accesibles y ajustados a tus necesidades</li>
+            <li>Procesos rápidos y 100% online</li>
+            <li>Amplia red de profesionales y servicios</li>
+        </ul>
+    </section>
+
+    <footer>
+        2025 Aseguradora Premium – Todos los derechos reservados
+    </footer>
+
+    <script>
+        if (localStorage.getItem("usuario")) {
+            const nombre = localStorage.getItem("usuario");
+            document.getElementById("usuarioBienvenido").style.display = "inline";
+            document.getElementById("usuarioBienvenido").textContent = "Bienvenido, " + nombre;
+            document.getElementById("linkRegistro").style.display = "none";
+            document.getElementById("linkLogin").style.display = "none";
+        }
+    </script>
+</body>
+</html>
